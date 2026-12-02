@@ -20,7 +20,7 @@ Tested with `@mastra/core@1.75.0`, `@mastra/editor@0.16.0`, and MCP SDK `1.32.1`
 
 ## 2. Get an API key
 
-1. Register or sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_api_key). If needed, choose **Initialize General Application**.
+1. Register or sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_api_key).
 2. Open **General application**. Copy its application API key, or choose **Manage Keys → Create** to make a dedicated key named `Mastra Suno`.
 3. Check Suno access, current balance, expiration, and current prices before generation. If **Allowed APIs** is enabled, this guide needs `/suno/audios` and `/suno/tasks`; other optional tools require their respective API permissions.
 
