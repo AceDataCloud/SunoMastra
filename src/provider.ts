@@ -98,7 +98,7 @@ export class ServiceToolProvider implements ToolProvider {
     this.info = Object.freeze({ id: service.slug, name: service.name, description: service.description });
     this.displayName = service.name;
     this.#allowlist = options.allowedTools ? new Set(options.allowedTools) : undefined;
-    this.#client = new Client({ name: service.packageName, version: '0.1.0' }, { capabilities: {} });
+    this.#client = new Client({ name: service.packageName, version: '0.1.1' }, { capabilities: {} });
     this.#transport = options.transport ?? new StreamableHTTPClientTransport(new URL(service.endpoint), {
       requestInit: { headers: { Authorization: `Bearer ${options.apiKey!.trim()}` } },
     });

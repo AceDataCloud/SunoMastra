@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/mastra-suno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Suno music generation and task-query ToolProvider for Mastra agents and Studio, by Ace Data Cloud.",
   "type": "module",
   "license": "MIT",
