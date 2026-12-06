@@ -24,8 +24,6 @@ npm install https://github.com/AceDataCloud/SunoMastra/releases/download/v0.1.0/
 
 ![复制应用 Key 或打开密钥管理](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![创建专用 Key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
 图片来自 SunoDify 固定提交中的真实 Ace 控制台，只展示同一控制台操作；不是 Mastra 截图。2026-10-18 核对引用。只复制 token 字符串，不带 `Bearer `、引号或截图打码字符。平台管理 token 不等于生成服务应用 Key。
 
 将 `ACEDATACLOUD_API_KEY=你的应用Key` 放在 Mastra **服务器**的未提交环境中。不要放进提示词、浏览器代码或 Agent 导出。此版本使用服务器所有者的服务账户；应用需自己控制谁可调用工具，不提供每用户 OAuth 或租户账单隔离。

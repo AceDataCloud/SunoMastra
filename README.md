@@ -26,9 +26,7 @@ Tested with `@mastra/core@1.75.0`, `@mastra/editor@0.16.0`, and MCP SDK `1.32.1`
 
 ![Copy an application key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![Create a dedicated application key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These are real Ace console screenshots from the linked SunoDify commit, reused for the same console steps; they are not Mastra screenshots. Reference checked 2026-10-18. Copy only the token string, without `Bearer ` or quotation marks. A platform management token is not the application key used here.
+This is a real Ace console screenshot from the linked SunoDify commit, reused for the same console steps; it is not Mastra screenshots. Reference checked 2026-10-18. Copy only the token string, without `Bearer ` or quotation marks. A platform management token is not the application key used here.
 
 Store it in your **Mastra server's** uncommitted environment:
 
