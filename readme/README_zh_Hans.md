@@ -4,6 +4,8 @@
 
 [English](../README.md) · [获取应用 API Key](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_api_key) · [当前服务权限与价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_pricing)
 
+在 `suno_generate_music` 的 `model` 参数中传入 `chirp-v6.1` 或 `chirp-v6.1-wild`。通过 `suno_list_models` 可查看当前型号。
+
 ## 1. 安装版本化集成包
 
 这是独立社区集成 **0.1.0**，版本化安装包位于 [GitHub Release](https://github.com/AceDataCloud/SunoMastra/releases/tag/v0.1.0)，包名为 `@acedatacloud/mastra-suno`。npm 登记是独立分发渠道；Mastra 官方指南提案已关闭，本包没有官方目录条目。

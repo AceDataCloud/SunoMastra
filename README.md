@@ -4,6 +4,8 @@ Use **Suno music generation, lyrics, audio extension, and task queries** in Mast
 
 [简体中文](readme/README_zh_Hans.md) · [Get an application API key](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_api_key) · [Current access and pricing](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunomastra_readme_pricing)
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## 1. Install this integration
 
 **Version 0.1.0** is an independent community ToolProvider. Use the versioned package from [GitHub Releases](https://github.com/AceDataCloud/SunoMastra/releases/tag/v0.1.0). The package name is `@acedatacloud/mastra-suno`; npm registry publication is a separate distribution channel. Mastra closed the proposed official integration-guide request for now, so this package has no official Mastra directory listing.
